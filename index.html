@@ -4,8 +4,29 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Моя карта</title>
+  <style>
+    /* Карта занимает весь экран */
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    #map {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
 </head>
 <body>
-  <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A95214943aebee6c16014e4e07c89b2ce38a93db2da63f28700462b1a69a208f7&amp;width=400&amp;height=700&amp;lang=ru_RU&amp;scroll=true"></script>
+  <!-- Контейнер для карты -->
+  <div id="map"></div>
+
+  <!-- Подключаем ваш код конструктора, но убираем width/height -->
+  <script
+    type="text/javascript"
+    charset="utf-8"
+    async
+    src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A95214943aebee6c16014e4e07c89b2ce38a93db2da63f28700462b1a69a208f7&amp;lang=ru_RU&amp;scroll=true">
+  </script>
 </body>
 </html>
